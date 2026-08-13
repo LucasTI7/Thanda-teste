@@ -4,11 +4,16 @@
     "dbaeumer.vscode-eslint",
     "esbenp.prettier-vscode",
     "ms-vscode.vscode-typescript-next",
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> 628f5bbd945490801c28ef0ba83cab5555837c78
     // React & TypeScript
     "dsznajder.es7-react-js-snippets",
     "xabikos.ReactSnippets",
     "firsttris.vscode-jest-runner",
+<<<<<<< HEAD
 
     // Tailwind CSS
     "bradlc.vscode-tailwindcss",
@@ -32,15 +37,48 @@
     "ms-vscode.js-debug-nightly",
     "ms-vscode.js-debug",
 
+=======
+    
+    // Tailwind CSS
+    "bradlc.vscode-tailwindcss",
+    "Leniolabs.template-string-converter",
+    
+    // Framework & Build Tools
+    "antfu.vite",
+    
+    // Git & Version Control
+    "eamodio.gitlens",
+    "GitHub.copilot",
+    
+    // Database & Backend
+    "supabase.supabase-js",
+    
+    // API Testing
+    "humao.rest-client",
+    "hoppscotch.io",
+    
+    // Code Quality & Debugging
+    "ms-vscode.js-debug-nightly",
+    "ms-vscode.js-debug",
+    
+>>>>>>> 628f5bbd945490801c28ef0ba83cab5555837c78
     // UI/UX Improvements
     "ms-vscode-remote.remote-wsl",
     "mhutchie.git-graph",
     "ms-vscode.makefile-tools",
+<<<<<<< HEAD
 
     // Styling & Format
     "wayou.vscode-todo-highlight",
     "gruntfuggly.todo-tree",
 
+=======
+    
+    // Styling & Format
+    "wayou.vscode-todo-highlight",
+    "gruntfuggly.todo-tree",
+    
+>>>>>>> 628f5bbd945490801c28ef0ba83cab5555837c78
     // Snippets & Productivity
     "TabNine.tabnine-vscode",
     "usernamehw.errorlens"
