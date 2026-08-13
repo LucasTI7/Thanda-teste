@@ -26,8 +26,18 @@ export type Product = {
 };
 
 export const categories: Category[] = [
-  { slug: "em-alta", name: "Em Alta", emoji: "🔥", tagline: "O que todo mundo está comprando agora" },
-  { slug: "tecnologia", name: "Tecnologia", emoji: "💻", tagline: "Gadgets que resolvem de verdade" },
+  {
+    slug: "em-alta",
+    name: "Em Alta",
+    emoji: "🔥",
+    tagline: "O que todo mundo está comprando agora",
+  },
+  {
+    slug: "tecnologia",
+    name: "Tecnologia",
+    emoji: "💻",
+    tagline: "Gadgets que resolvem de verdade",
+  },
   { slug: "academia", name: "Academia", emoji: "🏋️", tagline: "Treino em casa ou na academia" },
   { slug: "casa", name: "Casa", emoji: "🏠", tagline: "Organização, conforto e estilo" },
   { slug: "cozinha", name: "Cozinha", emoji: "🍳", tagline: "Praticidade no dia a dia" },
@@ -237,8 +247,7 @@ export const products: Product[] = [
     name: "Kit 2 Bandejas Bambu para Servir e Decorar",
     description: "Servir café, petiscos ou organizar a bancada com cara de casa bem cuidada.",
     benefits: ["Bambu natural", "Duas peças em tamanhos diferentes", "Serve e decora"],
-    image:
-      "https://http2.mlstatic.com/D_NQ_NP_2X_994791-MLB114244859596_082026-V.webp",
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_994791-MLB114244859596_082026-V.webp",
     url: "https://meli.la/2N78Ei8",
     category: "cozinha",
     collections: ["achados-para-casa", "parecem-caros", "presentes-ate-100"],
@@ -249,8 +258,7 @@ export const products: Product[] = [
     name: "Kit 2 Luminárias de Tomada LED — Luz Noturna",
     description: "Luz suave no corredor e no quarto do bebê, sem pesar na conta de luz.",
     benefits: ["Liga direto na tomada", "LED econômico", "Ideal para quarto e corredor"],
-    image:
-      "https://http2.mlstatic.com/D_NQ_NP_2X_605181-MLA99600584362_122025-V.webp",
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_605181-MLA99600584362_122025-V.webp",
     url: "https://meli.la/2N71ToF",
     category: "casa",
     collections: ["achados-para-casa", "presentes-ate-100"],
@@ -262,8 +270,7 @@ export const products: Product[] = [
     name: "Kit 5 Pendentes de Teto Gota em Alumínio",
     description: "Troca simples que dá ar de reforma na cozinha ou na sala de jantar.",
     benefits: ["Alumínio resistente", "Cinco unidades no kit", "Visual moderno"],
-    image:
-      "https://http2.mlstatic.com/D_NQ_NP_2X_829354-MLA96109943951_102025-V.webp",
+    image: "https://http2.mlstatic.com/D_NQ_NP_2X_829354-MLA96109943951_102025-V.webp",
     url: "https://meli.la/12PdCHs",
     category: "casa",
     collections: ["achados-para-casa", "parecem-caros"],
@@ -274,8 +281,7 @@ export const products: Product[] = [
     name: "Kit 3 Bandejas Retangulares Decorativas de MDF",
     description: "Conjunto versátil para servir café, organizar o aparador ou decorar o bar.",
     benefits: ["Três peças retangulares", "Acabamento em MDF", "Serve e decora"],
-    image:
-      "https://http2.mlstatic.com/D_NQ_NP_766236-MLA111909511277_052026-V.webp",
+    image: "https://http2.mlstatic.com/D_NQ_NP_766236-MLA111909511277_052026-V.webp",
     url: "https://meli.la/1SZ53rG",
     category: "cozinha",
     collections: ["achados-para-casa", "parecem-caros", "presentes-ate-100"],
@@ -285,10 +291,10 @@ export const products: Product[] = [
     isNew: true,
     badge: "Top",
     name: "Bandeja de Bambu 40cm Decorativa e Organizadora",
-    description: "Bambu natural em tamanho generoso para servir café da manhã ou organizar a bancada.",
+    description:
+      "Bambu natural em tamanho generoso para servir café da manhã ou organizar a bancada.",
     benefits: ["Bambu sustentável", "40cm de largura", "Visual clean e natural"],
-    image:
-      "https://http2.mlstatic.com/D_NQ_NP_772574-MLB113139350374_072026-V.webp",
+    image: "https://http2.mlstatic.com/D_NQ_NP_772574-MLB113139350374_072026-V.webp",
     url: "https://meli.la/1By26fp",
     category: "cozinha",
     collections: ["achados-para-casa", "parecem-caros", "presentes-ate-100"],
@@ -297,10 +303,10 @@ export const products: Product[] = [
     id: "kit-bandejas-redondas-mdf",
     isNew: true,
     name: "Kit Bandejas Redondas de MDF",
-    description: "Conjunto de bandejas redondas para servir com charme e organizar detalhes da casa.",
+    description:
+      "Conjunto de bandejas redondas para servir com charme e organizar detalhes da casa.",
     benefits: ["Design redondo elegante", "MDF resistente", "Várias funções no dia a dia"],
-    image:
-      "https://http2.mlstatic.com/D_NQ_NP_984690-MLB114773313863_072026-V.webp",
+    image: "https://http2.mlstatic.com/D_NQ_NP_984690-MLB114773313863_072026-V.webp",
     url: "https://meli.la/11D8fym",
     category: "cozinha",
     collections: ["achados-para-casa", "parecem-caros", "presentes-ate-100"],
@@ -311,8 +317,7 @@ export const products: Product[] = [
     name: "Jogo de Taças Bowls de Vidro para Sobremesas e Sorvete",
     description: "Seis taças de vidro para sobremesas, sorvete e apresentar receitas com estilo.",
     benefits: ["Conjunto com 6 unidades", "Vidro resistente", "Ideal para sobremesas"],
-    image:
-      "https://http2.mlstatic.com/D_NQ_NP_761806-MLB110796598632_052026-V.webp",
+    image: "https://http2.mlstatic.com/D_NQ_NP_761806-MLB110796598632_052026-V.webp",
     url: "https://meli.la/2qL5iPL",
     category: "cozinha",
     collections: ["achados-para-casa", "presentes-ate-100"],
@@ -322,10 +327,10 @@ export const products: Product[] = [
     isNew: true,
     badge: "Top",
     name: "Faqueiro Tramontina 24 Peças Inox",
-    description: "Kit completo de talheres em aço inox para 6 pessoas, resistente e fácil de limpar.",
+    description:
+      "Kit completo de talheres em aço inox para 6 pessoas, resistente e fácil de limpar.",
     benefits: ["24 peças para 6 pessoas", "Aço inox resistente", "Não enferruja"],
-    image:
-      "https://http2.mlstatic.com/D_NQ_NP_662170-MLA110477309303_042026-V.webp",
+    image: "https://http2.mlstatic.com/D_NQ_NP_662170-MLA110477309303_042026-V.webp",
     url: "https://meli.la/2cA5X36",
     category: "cozinha",
     collections: ["achados-para-casa", "presentes-ate-100"],
@@ -336,8 +341,7 @@ export const products: Product[] = [
     name: "Faqueiro Tramontina Búzios 24 Peças com Detalhe",
     description: "Faqueiro com design clássico e detalhe diferenciado, pronto para mesa posta.",
     benefits: ["24 peças completas", "Aço inox com detalhe", "Marca Tramontina"],
-    image:
-      "https://http2.mlstatic.com/D_NQ_NP_931381-MLA96172499343_102025-V.webp",
+    image: "https://http2.mlstatic.com/D_NQ_NP_931381-MLA96172499343_102025-V.webp",
     url: "https://meli.la/1Gd2JNd",
     category: "cozinha",
     collections: ["achados-para-casa", "parecem-caros"],
@@ -349,8 +353,7 @@ export const products: Product[] = [
     name: "Kit Comida Japonesa 2 Pessoas em Bambu e Cerâmica",
     description: "Kit completo para montar um jantar japonês em casa com estilo e praticidade.",
     benefits: ["Serve 2 pessoas", "Bambu e cerâmica", "8 peças no conjunto"],
-    image:
-      "https://http2.mlstatic.com/D_NQ_NP_871351-MLB113745411278_072026-V.webp",
+    image: "https://http2.mlstatic.com/D_NQ_NP_871351-MLB113745411278_072026-V.webp",
     url: "https://meli.la/1xjxE9q",
     category: "cozinha",
     collections: ["achados-para-casa", "presentes-ate-100"],
@@ -360,10 +363,10 @@ export const products: Product[] = [
     isNew: true,
     badge: "Mais desejado",
     name: "Kit 10 Potes de Vidro Marmita Hermético 640ml",
-    description: "Potes de vidro com tampa hermética para marmita, freezer e organização na geladeira.",
+    description:
+      "Potes de vidro com tampa hermética para marmita, freezer e organização na geladeira.",
     benefits: ["10 potes de 640ml", "Tampa hermética", "Livre de BPA"],
-    image:
-      "https://http2.mlstatic.com/D_NQ_NP_900432-MLA113518359539_062026-V.webp",
+    image: "https://http2.mlstatic.com/D_NQ_NP_900432-MLA113518359539_062026-V.webp",
     url: "https://meli.la/2tW37A1",
     category: "cozinha",
     collections: ["achados-para-casa", "presentes-ate-100"],
@@ -372,16 +375,15 @@ export const products: Product[] = [
     id: "balanca-digital-cozinha",
     isNew: true,
     name: "Balança Digital de Cozinha 10kg Branca",
-    description: "Balança precisa para cozinha doméstica ou profissional, com capacidade de até 10 kg.",
+    description:
+      "Balança precisa para cozinha doméstica ou profissional, com capacidade de até 10 kg.",
     benefits: ["Capacidade de 10 kg", "Display digital", "Design compacto branco"],
-    image:
-      "https://http2.mlstatic.com/D_NQ_NP_898845-MLA105239244342_012026-V.webp",
+    image: "https://http2.mlstatic.com/D_NQ_NP_898845-MLA105239244342_012026-V.webp",
     url: "https://meli.la/11djnrG",
     category: "cozinha",
     collections: ["achados-para-casa", "presentes-ate-100"],
   },
 ];
-
 
 export const getCategory = (slug: string) => categories.find((c) => c.slug === slug);
 export const getCollection = (slug: string) => collections.find((c) => c.slug === slug);

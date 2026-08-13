@@ -15,7 +15,8 @@ export const Route = createFileRoute("/busca")({
       { title: "Buscar — Thanda Store" },
       {
         name: "description",
-        content: "Pesquise produtos selecionados pela Thanda por nome, categoria, coleção ou contexto.",
+        content:
+          "Pesquise produtos selecionados pela Thanda por nome, categoria, coleção ou contexto.",
       },
     ],
   }),

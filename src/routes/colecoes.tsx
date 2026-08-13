@@ -29,8 +29,8 @@ function CollectionsPage() {
           Coleções
         </h1>
         <p className="mt-3 text-muted-foreground">
-          As pessoas compram por contexto, não por categoria. Aqui cada coleção
-          responde a uma intenção real.
+          As pessoas compram por contexto, não por categoria. Aqui cada coleção responde a uma
+          intenção real.
         </p>
       </header>
 
@@ -48,9 +48,7 @@ function CollectionsPage() {
               <span className="text-3xl" aria-hidden>
                 {c.emoji}
               </span>
-              <h2 className="mt-4 font-display text-xl font-semibold text-foreground">
-                {c.name}
-              </h2>
+              <h2 className="mt-4 font-display text-xl font-semibold text-foreground">{c.name}</h2>
               <p className="mt-2 text-sm text-muted-foreground">{c.description}</p>
             </div>
             <p className="mt-6 text-xs uppercase tracking-widest text-primary">

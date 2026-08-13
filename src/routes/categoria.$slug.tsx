@@ -10,14 +10,22 @@ export const Route = createFileRoute("/categoria/$slug")({
   },
   head: ({ loaderData }) => {
     if (!loaderData) {
-      return { meta: [{ title: "Categoria indisponível — Thanda Store" }, { name: "robots", content: "noindex" }] };
+      return {
+        meta: [
+          { title: "Categoria indisponível — Thanda Store" },
+          { name: "robots", content: "noindex" },
+        ],
+      };
     }
     const { category } = loaderData;
     const title = `${category.name} — Thanda Store`;
     return {
       meta: [
         { title },
-        { name: "description", content: `${category.tagline}. Achados de ${category.name} selecionados.` },
+        {
+          name: "description",
+          content: `${category.tagline}. Achados de ${category.name} selecionados.`,
+        },
         { property: "og:title", content: title },
         { property: "og:description", content: category.tagline },
       ],

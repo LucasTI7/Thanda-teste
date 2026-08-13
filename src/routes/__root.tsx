@@ -88,17 +88,36 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Curadoria de produtos dos melhores sites de vendas organizada por categoria e por coleção: presentes até R$100, mais vendidos da semana, achados para casa e mais.",
       },
       { name: "author", content: "Thanda Store" },
-      { property: "og:title", content: "Thanda Store — Achados e ofertas dos melhores sites de vendas" },
+      {
+        property: "og:title",
+        content: "Thanda Store — Achados e ofertas dos melhores sites de vendas",
+      },
       {
         property: "og:description",
-        content: "Curadoria de produtos dos melhores sites de vendas organizada por categoria e por coleção: presentes até R$100, mais vendidos da semana, achados para casa e mais.",
+        content:
+          "Curadoria de produtos dos melhores sites de vendas organizada por categoria e por coleção: presentes até R$100, mais vendidos da semana, achados para casa e mais.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Thanda Store — Achados e ofertas dos melhores sites de vendas" },
-      { name: "twitter:description", content: "Curadoria de produtos dos melhores sites de vendas organizada por categoria e por coleção: presentes até R$100, mais vendidos da semana, achados para casa e mais." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/47e6af9f-9c04-4dc8-9e0f-3fb8390a3557/id-preview-93cc1f4a--46b110f9-eabd-4553-9e47-21ca2f6ab750.lovable.app-1785854209127.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/47e6af9f-9c04-4dc8-9e0f-3fb8390a3557/id-preview-93cc1f4a--46b110f9-eabd-4553-9e47-21ca2f6ab750.lovable.app-1785854209127.png" },
+      {
+        name: "twitter:title",
+        content: "Thanda Store — Achados e ofertas dos melhores sites de vendas",
+      },
+      {
+        name: "twitter:description",
+        content:
+          "Curadoria de produtos dos melhores sites de vendas organizada por categoria e por coleção: presentes até R$100, mais vendidos da semana, achados para casa e mais.",
+      },
+      {
+        property: "og:image",
+        content:
+          "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/47e6af9f-9c04-4dc8-9e0f-3fb8390a3557/id-preview-93cc1f4a--46b110f9-eabd-4553-9e47-21ca2f6ab750.lovable.app-1785854209127.png",
+      },
+      {
+        name: "twitter:image",
+        content:
+          "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/47e6af9f-9c04-4dc8-9e0f-3fb8390a3557/id-preview-93cc1f4a--46b110f9-eabd-4553-9e47-21ca2f6ab750.lovable.app-1785854209127.png",
+      },
     ],
     links: [
       {
@@ -150,8 +169,6 @@ function RootComponent() {
         <SiteFooter />
         <MobileAchadosBar />
       </div>
-
     </QueryClientProvider>
   );
 }
-

@@ -21,9 +21,10 @@ export async function trackPageView(path: string, title?: string) {
   const sessionId = getSessionId();
   if (!sessionId) return;
 
-  const referrer = document.referrer && !document.referrer.includes(window.location.host)
-    ? document.referrer.slice(0, 500)
-    : null;
+  const referrer =
+    document.referrer && !document.referrer.includes(window.location.host)
+      ? document.referrer.slice(0, 500)
+      : null;
 
   await supabase.from("page_views").insert({
     path: path.slice(0, 300),

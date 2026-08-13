@@ -19,10 +19,14 @@ export const Route = createFileRoute("/")({
         content:
           "Curadoria de produtos dos melhores sites de vendas organizada por categoria e por coleção: presentes até R$100, mais vendidos da semana, achados para casa e mais.",
       },
-      { property: "og:title", content: "Thanda Store — Achados e ofertas dos melhores sites de vendas" },
+      {
+        property: "og:title",
+        content: "Thanda Store — Achados e ofertas dos melhores sites de vendas",
+      },
       {
         property: "og:description",
-        content: "Curadoria de produtos dos melhores sites de vendas organizada por categoria e por coleção: presentes até R$100, mais vendidos da semana, achados para casa e mais.",
+        content:
+          "Curadoria de produtos dos melhores sites de vendas organizada por categoria e por coleção: presentes até R$100, mais vendidos da semana, achados para casa e mais.",
       },
     ],
   }),
@@ -59,8 +63,8 @@ function Home() {
               <span className="text-gold-gradient">dos melhores sites de vendas.</span>
             </h1>
             <p className="mt-6 max-w-lg text-base text-muted-foreground md:text-lg">
-              A Thanda garimpa, testa o custo-benefício e organiza tudo por contexto —
-              não só por categoria. Você acha o produto certo em menos cliques.
+              A Thanda garimpa, testa o custo-benefício e organiza tudo por contexto — não só por
+              categoria. Você acha o produto certo em menos cliques.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <Link
@@ -76,7 +80,6 @@ function Home() {
               >
                 💥 Promoções
               </Link>
-
             </div>
           </div>
         </div>
@@ -136,9 +139,7 @@ function Home() {
                   <h3 className="mt-4 font-display text-lg font-semibold text-foreground">
                     {c.name}
                   </h3>
-                  <p className="mt-2 line-clamp-2 text-sm text-muted-foreground">
-                    {c.description}
-                  </p>
+                  <p className="mt-2 line-clamp-2 text-sm text-muted-foreground">{c.description}</p>
                   <div className="mt-5 flex gap-2">
                     {items.map((p) => (
                       <img
@@ -231,10 +232,11 @@ function ReasonCard({
 }) {
   return (
     <div className="card-lift rounded-2xl border border-border bg-background p-6">
-      <span className="text-3xl" aria-hidden>{emoji}</span>
+      <span className="text-3xl" aria-hidden>
+        {emoji}
+      </span>
       <h3 className="mt-4 font-display text-lg font-semibold text-foreground">{title}</h3>
       <p className="mt-2 text-sm text-muted-foreground">{description}</p>
     </div>
   );
 }
-

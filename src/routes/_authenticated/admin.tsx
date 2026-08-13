@@ -10,7 +10,10 @@ export const Route = createFileRoute("/_authenticated/admin")({
   head: () => ({
     meta: [
       { title: "Painel — Thanda Store" },
-      { name: "description", content: "Painel administrativo com visitas, páginas e produtos mais clicados." },
+      {
+        name: "description",
+        content: "Painel administrativo com visitas, páginas e produtos mais clicados.",
+      },
       { name: "robots", content: "noindex" },
     ],
   }),
@@ -98,9 +101,21 @@ function AdminPage() {
       {data && (
         <>
           <div className="mt-8 grid gap-4 sm:grid-cols-3">
-            <StatCard icon={<Users className="size-4" />} label="Visitantes únicos" value={data.totals.visitors} />
-            <StatCard icon={<Eye className="size-4" />} label="Páginas vistas" value={data.totals.views} />
-            <StatCard icon={<MousePointerClick className="size-4" />} label="Cliques em produtos" value={data.totals.clicks} />
+            <StatCard
+              icon={<Users className="size-4" />}
+              label="Visitantes únicos"
+              value={data.totals.visitors}
+            />
+            <StatCard
+              icon={<Eye className="size-4" />}
+              label="Páginas vistas"
+              value={data.totals.views}
+            />
+            <StatCard
+              icon={<MousePointerClick className="size-4" />}
+              label="Cliques em produtos"
+              value={data.totals.clicks}
+            />
           </div>
 
           <Section title="Visitas por dia" icon={<BarChart3 className="size-4" />}>
@@ -144,7 +159,15 @@ function StatCard({ icon, label, value }: { icon: React.ReactNode; label: string
   );
 }
 
-function Section({ title, icon, children }: { title: string; icon: React.ReactNode; children: React.ReactNode }) {
+function Section({
+  title,
+  icon,
+  children,
+}: {
+  title: string;
+  icon: React.ReactNode;
+  children: React.ReactNode;
+}) {
   return (
     <div className="mt-8 rounded-xl border border-border bg-card p-5">
       <h2 className="flex items-center gap-2 font-display text-lg font-semibold text-foreground">
@@ -161,7 +184,11 @@ function DailyChart({ daily }: { daily: AdminStats["daily"] }) {
   return (
     <div className="flex h-40 items-end gap-1 overflow-x-auto">
       {daily.map((d) => (
-        <div key={d.day} className="flex min-w-[8px] flex-1 flex-col items-center gap-1" title={`${d.day}: ${d.views} visualizações, ${d.visitors} visitantes, ${d.clicks} cliques`}>
+        <div
+          key={d.day}
+          className="flex min-w-[8px] flex-1 flex-col items-center gap-1"
+          title={`${d.day}: ${d.views} visualizações, ${d.visitors} visitantes, ${d.clicks} cliques`}
+        >
           <div
             className="w-full rounded-t bg-primary/70 transition-all hover:bg-primary"
             style={{ height: `${(d.views / max) * 100}%`, minHeight: d.views > 0 ? "4px" : "2px" }}
@@ -196,7 +223,10 @@ function RankCard({
                 <span className="shrink-0 font-semibold text-muted-foreground">{r.value}</span>
               </div>
               <div className="mt-1 h-1.5 w-full rounded-full bg-surface-2">
-                <div className="h-full rounded-full bg-primary" style={{ width: `${(r.value / max) * 100}%` }} />
+                <div
+                  className="h-full rounded-full bg-primary"
+                  style={{ width: `${(r.value / max) * 100}%` }}
+                />
               </div>
             </li>
           ))}

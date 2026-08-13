@@ -125,7 +125,6 @@
   );
   --shadow-copper: 0 18px 45px -22px oklch(0.75 0.11 88 / 50%);
 
-
   --gradient-fade: linear-gradient(180deg, transparent, oklch(0.13 0 0 / 92%));
   --shadow-gold: 0 18px 50px -22px oklch(0.75 0.11 88 / 45%);
 }
@@ -167,12 +166,7 @@
 }
 
 @utility hairline-gold {
-  background: linear-gradient(
-    90deg,
-    transparent,
-    oklch(0.75 0.11 88 / 55%),
-    transparent
-  );
+  background: linear-gradient(90deg, transparent, oklch(0.75 0.11 88 / 55%), transparent);
 }
 
 @utility card-lift {
@@ -219,4 +213,3 @@
     color: var(--gold-soft);
   }
 }
-

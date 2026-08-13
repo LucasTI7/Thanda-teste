@@ -10,7 +10,12 @@ export const Route = createFileRoute("/colecao/$slug")({
   },
   head: ({ loaderData }) => {
     if (!loaderData) {
-      return { meta: [{ title: "Coleção indisponível — Thanda Store" }, { name: "robots", content: "noindex" }] };
+      return {
+        meta: [
+          { title: "Coleção indisponível — Thanda Store" },
+          { name: "robots", content: "noindex" },
+        ],
+      };
     }
     const { collection } = loaderData;
     const title = `${collection.name} — Thanda Store`;

@@ -14,7 +14,8 @@ export const Route = createFileRoute("/achados")({
       { property: "og:title", content: "Achados da semana — Thanda Store" },
       {
         property: "og:description",
-        content: "Os produtos mais recentes garimpados pela Thanda, com preço ao vivo dos melhores sites de vendas.",
+        content:
+          "Os produtos mais recentes garimpados pela Thanda, com preço ao vivo dos melhores sites de vendas.",
       },
     ],
   }),
@@ -39,8 +40,8 @@ function AchadosPage() {
           ✨ Achados da semana
         </h1>
         <p className="mt-3 text-muted-foreground">
-          Tudo que a Thanda garimpou por último nos melhores sites de vendas — preço e % OFF
-          lidos ao vivo e atualizados a cada 30 minutos.
+          Tudo que a Thanda garimpou por último nos melhores sites de vendas — preço e % OFF lidos
+          ao vivo e atualizados a cada 30 minutos.
         </p>
       </header>
 

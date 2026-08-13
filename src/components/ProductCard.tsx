@@ -13,7 +13,6 @@ function badgeClasses(product: Product) {
   return "btn-brand";
 }
 
-
 export function ProductCard({ product }: { product: Product }) {
   const { data } = usePrices();
   const info = data?.[product.id];
@@ -59,7 +58,7 @@ export function ProductCard({ product }: { product: Product }) {
         </h3>
         <p className="line-clamp-2 text-xs text-muted-foreground">{product.description}</p>
 
-        <div className="min-h-[46px]">
+        <div className="min-h-11.5">
           {info?.price != null ? (
             <>
               {info.originalPrice != null && (

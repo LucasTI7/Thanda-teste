@@ -5,13 +5,7 @@ import { categories } from "@/data/catalog";
 import logoAsset from "@/assets/thanda-logo.png.asset.json";
 import { socials } from "@/data/socials";
 
-function HeaderSearch({
-  className,
-  onNavigate,
-}: {
-  className?: string;
-  onNavigate?: () => void;
-}) {
+function HeaderSearch({ className, onNavigate }: { className?: string; onNavigate?: () => void }) {
   const navigate = useNavigate({ from: "/" });
 
   return (
@@ -39,8 +33,6 @@ function HeaderSearch({
     </form>
   );
 }
-
-
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
@@ -94,7 +86,6 @@ export function SiteHeader() {
           </button>
         </div>
       </div>
-
 
       <div className="hidden border-t border-border lg:block">
         <div className="mx-auto flex max-w-7xl justify-center gap-5 overflow-x-auto px-4 py-2 text-xs">
@@ -151,7 +142,6 @@ export function SiteHeader() {
             ))}
           </div>
         </div>
-
       )}
     </header>
   );
