@@ -1,0 +1,48 @@
+{
+  "recommendations": [
+    // Core Development Tools
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "ms-vscode.vscode-typescript-next",
+    
+    // React & TypeScript
+    "dsznajder.es7-react-js-snippets",
+    "xabikos.ReactSnippets",
+    "firsttris.vscode-jest-runner",
+    
+    // Tailwind CSS
+    "bradlc.vscode-tailwindcss",
+    "Leniolabs.template-string-converter",
+    
+    // Framework & Build Tools
+    "antfu.vite",
+    
+    // Git & Version Control
+    "eamodio.gitlens",
+    "GitHub.copilot",
+    
+    // Database & Backend
+    "supabase.supabase-js",
+    
+    // API Testing
+    "humao.rest-client",
+    "hoppscotch.io",
+    
+    // Code Quality & Debugging
+    "ms-vscode.js-debug-nightly",
+    "ms-vscode.js-debug",
+    
+    // UI/UX Improvements
+    "ms-vscode-remote.remote-wsl",
+    "mhutchie.git-graph",
+    "ms-vscode.makefile-tools",
+    
+    // Styling & Format
+    "wayou.vscode-todo-highlight",
+    "gruntfuggly.todo-tree",
+    
+    // Snippets & Productivity
+    "TabNine.tabnine-vscode",
+    "usernamehw.errorlens"
+  ]
+}
